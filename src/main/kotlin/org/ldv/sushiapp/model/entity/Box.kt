@@ -21,7 +21,7 @@ class Box(
     var nom: String,
     var nbPieces: Int,
     var prix: Double,
-    var nomimage: String,
+    var nomImage: String,
 
     @ManyToMany
     @JoinTable(

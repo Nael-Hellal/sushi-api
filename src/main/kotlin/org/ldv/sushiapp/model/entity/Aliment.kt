@@ -11,7 +11,7 @@ class Aliment(
 
     val nom: String,
 
-    @OneToMany(mappedBy = "aliments")
+    @OneToMany(mappedBy = "aliment")
     val alimentBoxes: MutableList<AlimentBox>
 ) {
 }

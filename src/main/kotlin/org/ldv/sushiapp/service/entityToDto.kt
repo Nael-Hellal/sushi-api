@@ -2,6 +2,7 @@ package org.ldv.sushiapp.service
 
 import org.ldv.sushiapp.dto.BoxDtoApi
 import org.ldv.sushiapp.model.entity.Box
+import org.ldv.sushiapp.dto.AlimentBoxDtoApi
 
 fun boxToBoxDtoApi(box: Box): BoxDtoApi {
     return BoxDtoApi(

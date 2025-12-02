@@ -7,7 +7,7 @@ import java.io.Serializable
 @Embeddable
 @Table(name = "aliments_boxes")
 class AlimentBoxId(
-    val voxId: Long,
+    val boxId: Long,
     val alimentId: Long
 ): Serializable {
 }

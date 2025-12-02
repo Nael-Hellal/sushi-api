@@ -10,7 +10,12 @@ class AlimentBox(
     val alimentBoxId: AlimentBoxId,
 
     @ManyToOne
-    @MapsId(value = "boxId")
+    @MapsId("boxId")
+    @JoinColumn(name = "fk_box_id")
+    val box: Box,
+
+    @ManyToOne
+    @MapsId(value = "alimentId")
     @JoinColumn(name = "fk_aliment_id")
 
     val aliment: Aliment,
